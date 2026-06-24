@@ -59,3 +59,12 @@ Run the pipeline:
 ```powershell
 python main.py
 ```
+
+---
+
+## Results
+
+Upon execution, the script trains the SimpleRNN model and outputs the following dashboard:
+
+![Stock Price Prediction Results](stock_prediction_results.png)
+
